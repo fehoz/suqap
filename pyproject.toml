@@ -1,0 +1,4 @@
+[project]
+name = "suqap"
+version = "0.1.0"
+description = "suqap: compact git utility for attr verify (python)"
